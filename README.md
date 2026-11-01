@@ -78,11 +78,7 @@ Solved **[X]+ problems** on [LeetCode](https://leetcode.com/u/priyanshu420/), fo
 
 ## GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshu-kumar-dev&show_icons=true&hide_border=true&theme=transparent&title_color=F7C843&icon_color=F7C843&text_color=FFFFFF" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-kumar-dev&layout=compact&hide_border=true&theme=transparent&title_color=F7C843&text_color=FFFFFF" height="170" />
-</p>
-
+<p align="center"> <a href="https://portfolio-tan-three-bg4fe781bp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-F7C843?style=for-the-badge&labelColor=111111" /></a> <a href="https://www.linkedin.com/in/priyanshukumar-sahu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://leetcode.com/u/priyanshu420/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a> </p> <p align="center"><b>Open to MERN Stack and Full Stack Developer internships.</b></p>
 ---
 
 ## Education
@@ -91,7 +87,7 @@ Solved **[X]+ problems** on [LeetCode](https://leetcode.com/u/priyanshu420/), fo
 
 ## Let's Connect
 
-📧 [your@email.com] · 📄 [Resume](https://portfolio-tan-three-bg4fe781bp.vercel.app/Priyanshu_Kumar_Resume.pdf)
+📧 priyanshukumarsahu123@gmail.com · 📄 [Resume](https://portfolio-tan-three-bg4fe781bp.vercel.app/Priyanshu_Kumar_Resume.pdf)
 
 <p align="center">
   <a href="https://portfolio-tan-three-bg4fe781bp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-F7C843?style=for-the-badge&labelColor=111111" /></a>
