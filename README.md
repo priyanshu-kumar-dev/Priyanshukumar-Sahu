@@ -43,7 +43,7 @@ I'm a MERN Stack Developer who builds complete web applications, from React inte
 [**Live Demo**](https://apnabazar-1.onrender.com/) · [**Source Code**](https://github.com/priyanshu-kumar-dev/ApnaBazar)
 
 <p align="center">
-  <img src="./apnabazar-preview.png" alt="ApnaBazar preview" width="90%" />
+  <img src="https://github.com/priyanshu-kumar-dev/Priyanshu-kumar-dev/raw/main/Screenshot%202026-08-25%20185036.png" alt="ApnaBazar preview" width="90%" />
 </p>
 
 A full-stack web application that combines an online shopping experience with local service features, built end to end with the MERN stack.
@@ -68,7 +68,7 @@ A full-stack web application that combines an online shopping experience with lo
 
 - **[Portfolio](https://github.com/priyanshu-kumar-dev/portfolio):** Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS, deployed on Vercel. [Live site](https://portfolio-tan-three-bg4fe781bp.vercel.app/)
 - **[AI Road Damage Detection & Severity Mapping](https://github.com/priyanshu-kumar-dev/AI-powered-road-damage-detection-and-severity-mapping-system):** AI-based system for detecting road damage and mapping its severity.
-- **[Bhasha-Setu](https://github.com/priyanshu-kumar-dev/Bhasha-Setu):** [add one-line description]
+- **[Bhasha-Setu](https://github.com/priyanshu-kumar-dev/Bhasha-Setu):** Multilingual communication project with real-time audio/video (WebRTC, Socket.IO) and AI-assisted translation (Gemini API).
 
 ---
 
@@ -87,11 +87,11 @@ Solved **[X]+ problems** on [LeetCode](https://leetcode.com/u/priyanshu420/), fo
 
 ## Education
 
-**[Degree, Branch]**, [College Name], [Year]
+**B.Tech in Computer Science**, Jagannath University, Rajasthan · Current CGPA: 8.3
 
 ## Let's Connect
 
-📧 [your@email.com] · 📄 [Link to resume PDF]
+📧 [your@email.com] · 📄 [Resume](https://portfolio-tan-three-bg4fe781bp.vercel.app/Priyanshu_Kumar_Resume.pdf)
 
 <p align="center">
   <a href="https://portfolio-tan-three-bg4fe781bp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-F7C843?style=for-the-badge&labelColor=111111" /></a>
