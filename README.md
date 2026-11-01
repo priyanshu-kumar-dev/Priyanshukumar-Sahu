@@ -30,13 +30,14 @@ I'm a MERN Stack Developer who builds complete web applications, from React inte
 | Database | MongoDB, Mongoose, MongoDB Atlas, PostgreSQL |
 | Auth | JWT authentication, OTP verification |
 | Integrations | Razorpay (payments), Cloudinary (media), 2Factor (OTP) |
+| Real-time & AI | WebRTC, Socket.IO, Gemini API |
 | Deployment | Render, Vercel |
 | Tools | Git, GitHub, Postman, VS Code |
 | Currently learning | TypeScript, System Design, Data Structures & Algorithms |
 
 ---
 
-## Featured Project
+## Featured Projects
 
 ### ApnaBazar: Full Stack E-Commerce & Local Services Platform
 
@@ -64,11 +65,28 @@ A full-stack web application that combines an online shopping experience with lo
 
 ---
 
+### Bhasha Setu: Multilingual Real-Time Communication with AI Translation
+
+[**Source Code**](https://github.com/priyanshu-kumar-dev/Bhasha-Setu) · *Current project*
+
+A multilingual communication platform that connects people across languages through real-time audio/video calls and AI-assisted translation.
+
+**Features and implementation**
+
+- **Real-time communication:** audio and video calls built with WebRTC
+- **Signaling:** Socket.IO for connecting users and exchanging connection setup
+- **AI translation:** translation integrated with the Gemini API
+- **Frontend:** interactive React.js interface
+- **Backend:** Node.js and Express.js server
+
+**Stack:** React.js · Node.js · Express.js · WebRTC · Socket.IO · Gemini API
+
+---
+
 ## Other Projects
 
 - **[Portfolio](https://github.com/priyanshu-kumar-dev/portfolio):** Personal developer portfolio built with Next.js, TypeScript and Tailwind CSS, deployed on Vercel. [Live site](https://portfolio-tan-three-bg4fe781bp.vercel.app/)
 - **[AI Road Damage Detection & Severity Mapping](https://github.com/priyanshu-kumar-dev/AI-powered-road-damage-detection-and-severity-mapping-system):** AI-based system for detecting road damage and mapping its severity.
-- **[Bhasha-Setu](https://github.com/priyanshu-kumar-dev/Bhasha-Setu):** Multilingual communication project with real-time audio/video (WebRTC, Socket.IO) and AI-assisted translation (Gemini API).
 
 ---
 
@@ -78,7 +96,11 @@ Solved **[X]+ problems** on [LeetCode](https://leetcode.com/u/priyanshu420/), fo
 
 ## GitHub Stats
 
-<p align="center"> <a href="https://portfolio-tan-three-bg4fe781bp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-F7C843?style=for-the-badge&labelColor=111111" /></a> <a href="https://www.linkedin.com/in/priyanshukumar-sahu/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a> <a href="https://leetcode.com/u/priyanshu420/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a> </p> <p align="center"><b>Open to MERN Stack and Full Stack Developer internships.</b></p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshu-kumar-dev&show_icons=true&hide_border=true&theme=dark&title_color=F7C843&icon_color=F7C843&text_color=FFFFFF" height="170" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshu-kumar-dev&layout=compact&hide_border=true&theme=dark&title_color=F7C843&text_color=FFFFFF" height="170" alt="Top languages" />
+</p>
+
 ---
 
 ## Education
@@ -87,7 +109,7 @@ Solved **[X]+ problems** on [LeetCode](https://leetcode.com/u/priyanshu420/), fo
 
 ## Let's Connect
 
-📧 priyanshukumarsahu123@gmail.com · 📄 [Resume](https://portfolio-tan-three-bg4fe781bp.vercel.app/Priyanshu_Kumar_Resume.pdf)
+📧 [your@email.com] · 📄 [Resume](https://portfolio-tan-three-bg4fe781bp.vercel.app/Priyanshu_Kumar_Resume.pdf)
 
 <p align="center">
   <a href="https://portfolio-tan-three-bg4fe781bp.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-F7C843?style=for-the-badge&labelColor=111111" /></a>
